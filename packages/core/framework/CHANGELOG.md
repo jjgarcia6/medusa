@@ -1,5 +1,21 @@
 # @medusajs/framework
 
+## 2.24.4
+
+### Patch Changes
+
+- [#18379](https://github.com/medusajs/medusa/pull/18379) [`6533f17`](https://github.com/medusajs/medusa/commit/6533f172fd8bac53bde439bf97c996fb16230b61) Thanks [@medusa-os-bot](https://github.com/apps/medusa-os-bot)! - fix(framework): return a 400 instead of a 500 for a repeated or nested locale query
+
+- Updated dependencies [[`efe42c0`](https://github.com/medusajs/medusa/commit/efe42c0ddcf003cb1096b6c95e9ab229528d3f54)]:
+  - @medusajs/types@2.24.4
+  - @medusajs/modules-sdk@2.24.4
+  - @medusajs/orchestration@2.24.4
+  - @medusajs/utils@2.24.4
+  - @medusajs/workflows-sdk@2.24.4
+  - @medusajs/cli@2.24.4
+  - @medusajs/deps@2.24.4
+  - @medusajs/telemetry@2.24.4
+
 ## 2.24.3
 
 ### Patch Changes

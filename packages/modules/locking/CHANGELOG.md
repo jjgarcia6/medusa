@@ -1,5 +1,12 @@
 # @medusajs/locking
 
+## 2.24.4
+
+### Patch Changes
+
+- Updated dependencies [[`6533f17`](https://github.com/medusajs/medusa/commit/6533f172fd8bac53bde439bf97c996fb16230b61)]:
+  - @medusajs/framework@2.24.4
+
 ## 2.24.3
 
 ### Patch Changes

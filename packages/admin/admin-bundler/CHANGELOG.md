@@ -1,5 +1,17 @@
 # @medusajs/admin-bundler
 
+## 2.24.4
+
+### Patch Changes
+
+- [#18380](https://github.com/medusajs/medusa/pull/18380) [`50e676f`](https://github.com/medusajs/medusa/commit/50e676fdda5fd9425de56c3662a41d9a63deeccc) Thanks [@medusa-os-bot](https://github.com/apps/medusa-os-bot)! - fix(admin-bundler): build the admin with the production React runtime
+
+- Updated dependencies []:
+  - @medusajs/dashboard@2.24.4
+  - @medusajs/admin-shared@2.24.4
+  - @medusajs/admin-vite-plugin@2.24.4
+  - @medusajs/ui-preset@2.24.4
+
 ## 2.24.3
 
 ### Patch Changes
